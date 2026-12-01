@@ -1,3 +1,9 @@
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/mannn7/makefun-btc-race-4h-2/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/mannn7/makefun-btc-race-4h-2/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+
+[View the bounty on make.fun](https://make.fun/bounty/btc-race-4h-20261201-1000)
+
 # Trend-Step BTC Scalper — btc-race-4h-20261201-1000
 
 A long-only BTC (cbBTC/USDC) scalper for the make.fun 4-hour race on 1-minute
